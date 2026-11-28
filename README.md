@@ -32,7 +32,7 @@
 ## Tech Stack
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,go,java,kotlin,rust,php,powershell," />
+  <img src="https://skillicons.dev/icons?i=python,ts,go,java,rust,php,powershell," />
 </p>
 
 ### Frameworks and Libraries
